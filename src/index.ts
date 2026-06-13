@@ -91,6 +91,12 @@ export * from './dialect/sqlite/sqlite-query-compiler.js'
 export * from './dialect/sqlite/sqlite-introspector.js'
 export * from './dialect/sqlite/sqlite-adapter.js'
 
+export * from './dialect/d1-object/d1-object-dialect.js'
+export type * from './dialect/d1-object/d1-object-dialect-config.js'
+export * from './dialect/d1-object/d1-object-driver.js'
+export * from './dialect/d1-object/d1-object-errors.js'
+export * from './dialect/d1-object/d1-object-utils.js'
+
 export * from './dialect/mysql/mysql-dialect.js'
 export type * from './dialect/mysql/mysql-dialect-config.js'
 export * from './dialect/mysql/mysql-driver.js'
